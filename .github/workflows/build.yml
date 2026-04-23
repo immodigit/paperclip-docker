@@ -23,7 +23,7 @@ jobs:
 
     steps:
       - name: Checkout upstream
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           repository: ${{ env.UPSTREAM_REPO }}
           ref: ${{ github.event.inputs.ref || 'master' }}
